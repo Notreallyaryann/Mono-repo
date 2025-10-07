@@ -36,3 +36,14 @@ yarn-error.log*
 # Misc
 .DS_Store
 *.pem
+# Fonts, images
+*.woff
+*.woff2
+*.eot
+*.ttf
+*.otf
+*.ico
+*.png
+*.jpg
+*.jpeg
+*.svg
